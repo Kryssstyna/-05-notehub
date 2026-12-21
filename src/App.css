@@ -1,0 +1,54 @@
+.app {
+  width: 100%;
+}
+
+.toolbar {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.toolbar > :first-child {
+  justify-self: start;
+}
+
+.toolbar > :last-child {
+  justify-self: end;
+}
+
+.createButton {
+  padding: 8px 16px;
+  color: #fff;
+  background-color: #007bff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.createButton:hover {
+  background-color: #0056b3;
+}
+
+main {
+  width: 100%;
+}
+
+@media (max-width: 700px) {
+  .toolbar {
+    grid-template-columns: 1fr;
+    justify-items: stretch;
+  }
+
+  .toolbar > :first-child,
+  .toolbar > :last-child {
+    justify-self: stretch;
+  }
+
+  .toolbar > :nth-child(2) {
+    justify-self: center;
+  }
+}
